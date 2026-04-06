@@ -7,6 +7,7 @@ A collection of cool hidden and not so hidden features of Git and GitHub. This c
 
 GitHub Cheat Sheet is sponsored by [Snapshot: create interactive professional-quality product photos using AI](https://www.snapshotapp.io/)
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for GitHub workflow automation, multi-agent orchestration, and development coordination. MIT licensed.
 ## Table of Contents
   - [GitHub](#github)
     - [Ignore Whitespace](#ignore-whitespace)
