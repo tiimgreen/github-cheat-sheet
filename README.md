@@ -628,9 +628,10 @@ You can define a template for all new pull requests opened in your project. The 
 [Pull request template file generator](https://www.talater.com/open-source-templates/)
 
 ### Octicons
-GitHubs icons (Octicons) have now been open sourced.
+Octicons are GitHub's open source SVG icons.
 
-![Octicons](https://og.github.com/octicons/octicons@1200x630.png)
+![Octicons](https://user-images.githubusercontent.com/54012/138925195-5779c51d-ff8c-4264-a914-e64f4843893d.png#gh-light-mode-only)
+![Octicons](https://user-images.githubusercontent.com/54012/138925203-80e1afa1-ba54-4731-9525-3c41186663f9.png#gh-dark-mode-only)
 
 [*Read more about GitHub's Octicons*](https://octicons.github.com)
 
