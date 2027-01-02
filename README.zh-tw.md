@@ -697,7 +697,7 @@ $ git fetch origin '+refs/pull/*/head:refs/remotes/origin/pr/*'
 對基於派生庫的 Pull Request，可以通過先 `checkout` 代表此 Pull Request 的遠端分支再由此分支建立一個本地分支：
 
 ```bash
-$ git checkout pr/42 pr-42
+$ git checkout -b pr-42 origin/pr/42
 ```
 
 操作多個倉庫的時候，可以在 Git 中設置獲取 Pull Request 的全局選項。

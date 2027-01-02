@@ -807,7 +807,7 @@ $ git fetch origin '+refs/pull/*/head:refs/remotes/origin/pr/*'
 로컬 브랜치를 만드는 것은 유용합니다.
 
 ```bash
-$ git checkout pr/42 pr-42
+$ git checkout -b pr-42 origin/pr/42
 ```
 
 여러 저장소를 다루어야 한다면, 전역 Git 설정에서 풀 리퀘스트를 받을(fetching) 수 있도록 설정 할 수도 있습니다.
