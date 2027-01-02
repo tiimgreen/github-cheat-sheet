@@ -789,7 +789,7 @@ Or setup the remote to fetch Pull Requests automatically by adding these corresp
 For Fork-based Pull Request contributions, it's useful to `checkout` a remote branch representing the Pull Request and create a local branch from it:
 
 ```bash
-$ git checkout pr/42 pr-42
+$ git checkout -b pr-42 origin/pr/42
 ```
 
 Or should you work on more repositories, you can globally configure fetching pull requests in the global git config instead.

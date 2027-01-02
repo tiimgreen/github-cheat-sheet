@@ -720,7 +720,7 @@ $ git fetch origin '+refs/pull/*/head:refs/remotes/origin/pr/*'
 フォークされてから送られてきたpull requestに対しては、そのpull requestを参照するリモート・ブランチから直接ローカル・ブランチとしてチェックアウトすると便利だろう:
 
 ```bash
-$ git checkout pr/42 pr-42
+$ git checkout -b pr-42 origin/pr/42
 ```
 
 もしくは様々なリポジトリで作業をするのなら、代わりにグローバルのGit設定で行うことにより、pull requestの取得をグローバルに設定すると良いだろう。
